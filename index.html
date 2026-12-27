@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="glow" id="glow"></div>
+    <header>
+        <a class="logo" href="#home" id="logo"></a>
+        <nav id="nav"></nav>
+        <a class="btn small" href="#contact">Contact</a>
+        <button id="burger" aria-label="Open menu">&#9776;</button>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p class="hi">Hi, I'm <span class="script" id="name"></span></p>
+                <h1 id="role"></h1>
+                <p id="tagline"></p>
+                <p class="find">Find me on</p>
+                <div class="socials" id="socials"> </div>
+                <div class="cta"><a class="btn" href="#projects">View Projects</a><a class="btn ghost" id="resume" download>Resume</a></div>
+            </div>
+            <div class="photo-wrap">
+                <i class="orb o1"></i><i class="orb o2"></i>
+                <div class="circle"></div>
+                <div class="cut"><img src="images/archana.png" alt="Portrait photo"></div>
+            </div>
+            <div id="heroWaves"></div>
+        </section>
+        <section id="about" class="sec">
+            <h2>About Me</h2>
+            <div id="aboutBody"></div>
+        </section>
+        <section id="education" class="sec">
+            <h2>Education</h2>
+            <div id="eduBody"></div>
+        </section>
+        <section id="experience" class="sec">
+            <h2>Experience</h2>
+            <div id="expBody"></div>
+        </section>
+        <section id="skills" class="sec">
+            <h2>Skills</h2>
+            <div id="skillBody"></div>
+        </section>
+        <section id="projects" class="sec">
+            <h2>Projects</h2>
+            <div id="projBody"></div>
+        </section>
+        <section id="hobbies" class="sec">
+            <h2>Hobbies</h2>
+            <div id="hobBody"></div>
+        </section>
+        <section id="contact" class="sec">
+            <h2>Contact</h2>
+            <div id="contactBody"></div>
+        </section>
+    </main>
+    <footer>
+        <div class="foot-in" id="footBody"></div>
+        <div id="footWaves"></div>
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
